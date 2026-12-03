@@ -1,0 +1,5 @@
+# ROMs : jamais dans le dépôt
+*.gb
+*.gbc
+# doublon du patch publié
+Batman-DXPLUS_FR_V5.ips
