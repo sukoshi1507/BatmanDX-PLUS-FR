@@ -2,4 +2,6 @@
 *.gb
 *.gbc
 # doublon du patch publié
-Batman-DXPLUS_FR_V5.ips
+Batman-DXPLUS_FR_V*.ips
+# sauvegardes
+*.sav

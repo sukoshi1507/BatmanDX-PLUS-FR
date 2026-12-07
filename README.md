@@ -41,7 +41,7 @@ Ce romhack transforme *Batman - The Video Game* (Game Boy) en version « DX » p
 5. Jouez !
 
 La ROM patchée fait **256 Ko**.
-`MD5 attendu : 2ddb72f513a9832de72421ba70bded7f`
+`MD5 attendu : 56917ad74260fc71bcd5988b31031d91`
 
 ## ℹ️ À savoir
 
